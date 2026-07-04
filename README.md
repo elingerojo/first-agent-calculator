@@ -71,7 +71,7 @@ DEEPSEEK_API_KEY=sk-your-deepseek-api-key-here
 Run the agent directly with `tsx` (TypeScript executor, already included as a dev dependency):
 
 ```powershell
-npx tsx calculator.ts
+npx tsx src/calculator/calculator.ts
 ```
 
 You should see output similar to:
